@@ -1,0 +1,37 @@
+# Secrets — NEVER commit these
+.env
+.env.local
+credentials.json
+token.json
+*.pem
+*.key
+
+# Generated files
+pending_priorities.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
